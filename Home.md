@@ -36,6 +36,11 @@ You have 4 options (that I think of):
     - I didn't do this, because I want to create a product that the Rav will easily create new version of the application, without my help. Thus, it's better to keep less non-Python dependencies.
 - Use another Cloud build service. It appears to be more services like PGB.
     
+# Creating LaTeX
+Currently, there are some local modifications for one LaTeX library in my computer, and another one that I've created for this project - based on my modifications.  
+
+I just recently got notification that my changes have been accepted.  
+Soon, I should check the new version, and package my library, and then (hopefully) I will update this section.
 
 # Debugging
 In order to debug, uncomment the `application android:debuggable="true"` line from `config.xml`.  
